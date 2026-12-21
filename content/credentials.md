@@ -1,35 +1,32 @@
 ---
-title: "Education and verification"
-description: "Academic and professional records available for verification."
+title: "Education and record"
+description: "Aban Hasan: formal study and selected credentials."
 ---
 
 <p class="eyebrow">Record</p>
 
-This is a concise record of formal study and selected credentials. Supporting documents remain available for verification.
+A concise record of formal study and selected credentials. Verification documents are not published here; copies are available on request.
 
 <div class="record-grid">
   <article class="record-card record-card--current">
-    <p class="record-card__meta">Current · 2025—present</p>
-    <h2>BITS Pilani</h2>
-    <p>Computer Science · second year</p>
-    <p class="record-card__note">A current academic program alongside Scaler School of Technology.</p>
-    <p><a href="/credentials/bits-pilani-enrollment.pdf">View enrollment record</a></p>
+    <p class="record-card__meta">Current · 2025–present</p>
+    <h2>Scaler School of Technology</h2>
+    <p>BSc Computer Science and AI</p>
+    <p class="record-card__note">Four-year programme, full-time, Bengaluru.</p>
   </article>
 
   <article class="record-card record-card--current">
-    <p class="record-card__meta">Current · 2025—present</p>
-    <h2>Scaler School of Technology</h2>
-    <p>Computer Science · second year · full-time</p>
-    <p class="record-card__note">A current full-time program alongside BITS Pilani.</p>
-    <p><a href="/credentials/sst-offer.pdf">View enrollment record</a></p>
+    <p class="record-card__meta">Current · 2025–present</p>
+    <h2>BITS Pilani</h2>
+    <p>BS Computer Science</p>
+    <p class="record-card__note">Online, alongside Scaler.</p>
   </article>
 
   <article class="record-card">
-    <p class="record-card__meta">Previous study · 2024—2025</p>
+    <p class="record-card__meta">Previous · 2023–2024</p>
     <h2>Carleton University</h2>
-    <p>Computer Science · first year completed</p>
-    <p class="record-card__note">A formative first year in computing, including recognition for academic performance.</p>
-    <p><a href="/credentials/carleton-transcript.pdf">View transcript</a> · <a href="/credentials/carleton-scholarship.pdf">View scholarship record</a></p>
+    <p>Computer Science, first year</p>
+    <p class="record-card__note">One year in Ottawa before returning to India.</p>
   </article>
 </div>
 
@@ -37,24 +34,20 @@ This is a concise record of formal study and selected credentials. Supporting do
 
 <div class="record-grid record-grid--compact">
   <article class="record-card">
-    <p class="record-card__meta">Research</p>
-    <h3>Clevered AI</h3>
-    <p>Research internship certificate.</p>
-    <p><a href="/credentials/clevered-ai-certificate.pdf">View certificate</a></p>
+    <p class="record-card__meta">Programme</p>
+    <h3>IIT Ropar, with Masai</h3>
+    <p>Nine-month programme in artificial intelligence, 2022.</p>
   </article>
   <article class="record-card">
-    <p class="record-card__meta">AI / ML</p>
-    <h3>IIT Ropar</h3>
-    <p>Advanced certification in AI and machine learning.</p>
-    <p><a href="/credentials/IIT-Ropar.jpeg">View certificate</a></p>
+    <p class="record-card__meta">Internship</p>
+    <h3>Clevered</h3>
+    <p>Three-month AI internship under a University of Oxford Department of Education supervisor.</p>
+  </article>
+  <article class="record-card">
+    <p class="record-card__meta">Course</p>
+    <h3>BlueDot</h3>
+    <p>Frontier AI Governance, completed 2026.</p>
   </article>
 </div>
 
-## Admissions record
-
-<div class="record-list">
-  <a href="/credentials/waterloo-math-offer.pdf"><span>University of Waterloo</span><small>Mathematics offer</small></a>
-  <a href="/credentials/waterloo-laurier-offer.pdf"><span>Waterloo–Laurier</span><small>Computer Science and Business double-degree offer</small></a>
-</div>
-
-The documents above are retained for verification; the site itself is intended to foreground current work.
+The full record, with dates and current roles, is on the [resume](/resume/).
