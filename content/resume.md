@@ -31,7 +31,7 @@ A behavioural study of whether a sentence about consequences changes what a mode
 BSc Computer Science and Artificial Intelligence, full-time.
 
 ### BITS Pilani
-<p class="project-meta">Online · 2025–present</p>
+<p class="project-meta">Online · 2026–present</p>
 
 BS Computer Science.
 

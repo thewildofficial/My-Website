@@ -16,7 +16,7 @@ A concise record of formal study and selected credentials. Verification document
   </article>
 
   <article class="record-card record-card--current">
-    <p class="record-card__meta">Current · 2025–present</p>
+    <p class="record-card__meta">Current · 2026–present</p>
     <h2>BITS Pilani</h2>
     <p>BS Computer Science</p>
     <p class="record-card__note">Online, alongside Scaler.</p>
