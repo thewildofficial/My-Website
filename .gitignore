@@ -18,5 +18,8 @@ local-config.js
 
 /.playwright-mcp
 
+# Local podcast production tools, models, and preview files
+/.podcast-work/
+
 # Local Netlify folder
 .netlify

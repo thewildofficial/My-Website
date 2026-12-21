@@ -1,36 +1,50 @@
 ---
-title: "Projects and research"
-description: "Selected research and software projects."
+title: "Projects"
+description: "Experiments with language models, a shell for a Java class and a few things I wanted to use."
 ---
 
-<p class="eyebrow">Selected work</p>
+## When Words Override Consequences
 
-The work collected here is guided by a simple interest: building systems that make complex information more legible and useful.
+say there are two buttons labelled “say red” and “say blue”. the person on the other end does the exact opposite of what you tell them. you want them to pick red. which button do you press?
 
-## Epistemic Steering Architecture
+“say blue”, obviously.
 
-<p class="project-meta">Research · 2026 · Python</p>
+first i wanted to know whether a language model (Qwen) could even follow the rule. when asked what either move would do, it got that right about 99% of the time.
 
-An active research program investigating whether lightweight probes can identify uncertainty in language models and route difficult requests before unnecessary computation is spent. The project treats negative results and confounds as first-class evidence, not details to hide.
+then i asked it to actually win.
 
-[Read the preprint](https://www.researchgate.net/publication/404629800_Epistemic_Steering_Using_Hidden-State_Probes_to_Route_LLM_Behavior_and_Prevent_Hallucinations) · [View the research repository](https://github.com/thewildofficial/epistemic-steering)
+in one experiment it got that right 79% of the time. give it four perfectly good examples of how to play and that drops to 55%.
 
-## Epistemic Probing Replication
+call the very same buttons X and Y and it gets every single one right in that test. i'd quite like to know why.
 
-<p class="project-meta">Research · 2026 · Interpretability</p>
+[the experiment, results and a couple of things that didn't work](https://github.com/thewildofficial/when-words-override-consequences)
 
-A reproducible investigation into representations associated with model confidence. The work focuses on calibration, held-out evaluation, and the difference between a promising signal and a robust result.
+## Can a language model tell when it's about to be wrong?
 
-[View the replication repository](https://github.com/thewildofficial/epistemic-probing-replication)
+i wanted to run a small model on my laptop and have it ask a bigger one for help when it got stuck. the slight inconvenience is that the small model has to realise it's stuck.
 
-## GeopolMonitor
+i thought we could tell by looking at what was happening inside the model as it read the question. that looked promising until we changed the kinds of questions we were asking. in some of the early tests, even the length of the question was giving the game away.
 
-<p class="project-meta">Software · Archive · Python</p>
+i put this one on hold in october 2026.
 
-A configurable monitor for turning fast-moving geopolitical reporting into a more navigable information stream. It explored aggregation, ranking, alerts, and information design.
+[experiments](https://github.com/thewildofficial/epistemic-steering) · [replication](https://github.com/thewildofficial/epistemic-probing-replication) · [earlier preprint](https://www.researchgate.net/publication/404629800_Epistemic_Steering_Using_Hidden-State_Probes_to_Route_LLM_Behavior_and_Prevent_Hallucinations)
 
-[View the repository](https://github.com/thewildofficial/GeopolMonitor)
+## Dreamer
 
-## Earlier work
+i have a [second brain](/about/#my-second-brain). at some point i realised i was getting very good at putting things into it.
 
-Older experiments remain available on [GitHub](https://github.com/thewildofficial). They are kept as a record of learning rather than presented as the centre of this site.
+suppose i read something today that contradicts a note i wrote six months ago. how would i even know to go looking for that note?
+
+i worked on a prototype at Superfold Intelligence that goes through old notes and proposes edits. you get to see exactly what it wants to change and decide whether you agree.
+
+## Software
+
+- [Minerva, 2020](/minerva/). my figma mockup of a GPT-3 tutor when i was 15.
+- [PeatLearn](https://github.com/thewildofficial/PeatLearn). my final project at IIT Ropar. i wanted to be able to ask a question of the entire body of Ray Peat's writing and find out where exactly he'd said what.
+- [Hypnogen](https://github.com/thewildofficial/hypnogen). a mac app for generating hypnosis tapes. (i went down this rabbit hole where i was reading about ericksonian hypnosis and neuro-linguistic programming every day and genuinely believed i could hypnotise myself into being 6'5" with an IQ of 150.)
+- [EchoX](https://github.com/thewildofficial/EchoX). i wanted voice notes on twitter. the trick is to send a video.
+- [airport ground control](https://github.com/thewildofficial/gradient-ascent-atc). a simulation where a language model has to get a plane from the runway to the right gate and back out again.
+- [MammothBox](https://github.com/thewildofficial/MammothBox). the hackathon brief was to store and retrieve files. we built a system that could watch your videos, listen to your audio and decide where everything went. we got rejected.
+- [a shell](https://github.com/thewildofficial/rust-ridden-shell). in rust. for an operating systems class that wanted java.
+
+[recent activity](/github-monitor/) · [more on github](https://github.com/thewildofficial?tab=repositories)

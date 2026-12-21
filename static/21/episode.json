@@ -1,0 +1,13 @@
+{
+  "title": "Twenty-one",
+  "artist": "Aban Hasan",
+  "audio": "/21/recording.mp3",
+  "duration": 2162.76,
+  "transcript": "/21/captions.json",
+  "transcriptStatus": "reviewed",
+  "photos": "/21/photos.json",
+  "analytics": {
+    "umamiWebsiteId": "3cdd3019-b071-4bdc-bbaa-b57689ffce5a",
+    "gaId": "G-G3F606BLYN"
+  }
+}

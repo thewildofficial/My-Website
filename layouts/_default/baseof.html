@@ -1,71 +1,24 @@
-<!DOCTYPE html>
-<html lang="{{.Site.LanguageCode}}">
-
+<!doctype html>
+<html lang="en">
 <head>
-
-
-		  {{ if .Site.Params.GoogleAnalyticsID }}
-		    {{ partial "analytics-gtag.html" . }}
-		      {{ end }}
-			 
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	{{- with .Site.Params.themeColor }}
-	<meta name="theme-color" content="{{.}}">
-	<meta name="msapplication-TileColor" content="{{.}}">
-	{{- end }}
-	{{- partial "structured-data.html" . }}
-	{{- partial "favicons.html" }}
-	<title>{{.Title}}</title>
-	{{ range .AlternativeOutputFormats -}}
-		{{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Title | safeHTML }}
-	{{ end -}}
-	{{ $style := resources.Get "scss/style.scss" | resources.ExecuteAsTemplate "css/style.css" . | toCSS | minify | fingerprint -}}
-	<link rel="stylesheet" href="{{ $style.Permalink }}" {{ printf "integrity=%q" $style.Data.Integrity | safeHTMLAttr }} crossorigin="anonymous">
-	{{- block "head" . -}}{{- end }}
-{{- if templates.Exists "partials/extra-head.html" -}}
-{{ partial "extra-head.html" . }}
-{{- end }}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#18191a">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="alternate" type="application/rss+xml" title="Aban Hasan" href="/posts/index.xml">
+  {{ partial "structured-data.html" . }}
+  {{ $css := resources.Get "site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  {{ if .Params.katex }}{{ partial "katex.html" . }}{{ end }}
+  {{ block "head" . }}{{ end }}
+  {{ if hugo.IsProduction }}
+    {{ if .Site.Params.GoogleAnalyticsID }}{{ partial "analytics-gtag.html" . }}{{ end }}
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="3cdd3019-b071-4bdc-bbaa-b57689ffce5a"></script>
+  {{ end }}
 </head>
-
-<body id="page" data-theme="dark">
-	{{ block "header" . -}}{{ end -}}
-	{{ block "main" . -}}{{ end -}}
-	{{ block "footer" . -}}{{ end }}
-
-	{{ $main := resources.Get "js/main.js" -}}
-	{{ if .Site.Params.code_copy_button | default true -}}
-		{{ $codeCopy := resources.Get "js/code-copy.js" -}}
-		{{ $script := slice $main $codeCopy | resources.Concat "js/bundle.js" | minify | fingerprint -}}
-		<script src="{{ $script.Permalink }}" {{ printf "integrity=%q" $script.Data.Integrity | safeHTMLAttr }} crossorigin="anonymous"></script>
-	{{ else -}}
-		{{ $script := $main | minify | fingerprint -}}
-		<script src="{{ $script.Permalink }}" {{ printf "integrity=%q" $script.Data.Integrity | safeHTMLAttr }} crossorigin="anonymous"></script>
-	{{ end }}
-	{{ $theme_script := resources.Get "js/theme-control.js" | minify | fingerprint -}}
-	<script src="{{ $theme_script.Permalink }}" {{ printf "integrity=%q" $theme_script.Data.Integrity | safeHTMLAttr }} crossorigin="anonymous"></script>
-
-{{- if templates.Exists "partials/extra-foot.html" -}}
-{{ partial "extra-foot.html" . }}
-{{- end }}
-
-<!-- Umami Analytics -->
-<script>
-  // Load Umami analytics asynchronously to prevent blocking
-  (function() {
-    const script = document.createElement('script');
-    script.src = 'https://cloud.umami.is/script.js';
-    script.setAttribute('data-website-id', '3cdd3019-b071-4bdc-bbaa-b57689ffce5a');
-    script.async = true;
-    script.onerror = function() {
-      console.log('Umami analytics failed to load (likely blocked by content blocker)');
-    };
-    document.head.appendChild(script);
-  })();
-</script>
-<!-- End Umami Analytics -->
-
+<body data-theme="dark">
+  {{ partial "header.html" . }}
+  {{ block "main" . }}{{ end }}
 </body>
-
 </html>

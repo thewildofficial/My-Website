@@ -1,0 +1,5 @@
+{{ $portrait := (resources.Get "kierkegaard.png").Resize "300x webp q83" }}
+<figure class="soren">
+  <a href="/posts/running-from-ourselves-kierkegaard/"><img src="{{ $portrait.RelPermalink }}" alt="Wilhelm Marstrand’s drawing of Søren Kierkegaard" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"></a>
+  <figcaption>søren, by Wilhelm Marstrand</figcaption>
+</figure>

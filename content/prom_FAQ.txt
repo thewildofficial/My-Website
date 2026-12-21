@@ -1,5 +1,5 @@
 q:  
-a: Send an email at abanhasan@tutanota.com, and Aban will respond to your query shortly
+a: Send an email at abanpersonal@gmail.com, and Aban will respond to your query shortly
 q: how can Prometheus help my business?
 a: We offer a variety of services that can level-up your business. 
 You can request services such as, but not limited to:

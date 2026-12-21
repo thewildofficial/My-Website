@@ -1,7 +1,7 @@
 /* GitHub Monitor - Clean, Modern Design */
 
 :root {
-  --monitor-primary: var(--highlight-color, #ff3385);
+  --monitor-primary: var(--link);
   --monitor-primary-hover: #ff5c9b;
   --monitor-secondary: var(--code-color, #50e3ca);
   --monitor-success: #10b981;
@@ -9,7 +9,7 @@
   --monitor-danger: #ef4444;
   --monitor-text: var(--text-color, #e2e2e2);
   --monitor-text-muted: var(--faded-text, #9ca3af);
-  --monitor-bg: var(--bg-color, #0d0d0d);
+  --monitor-bg: #18191a;
   --monitor-surface: rgba(255, 255, 255, 0.02);
   --monitor-surface-strong: rgba(255, 255, 255, 0.06);
   --monitor-border: rgba(255, 255, 255, 0.12);
@@ -17,17 +17,17 @@
   --monitor-grid-line: rgba(255, 255, 255, 0.08);
   --monitor-card-bg: var(--monitor-surface);
   --monitor-card-hover: rgba(255, 255, 255, 0.04);
-  --monitor-radius-lg: 18px;
-  --monitor-radius-md: 12px;
-  --monitor-radius-sm: 8px;
+  --monitor-radius-lg: 0;
+  --monitor-radius-md: 0;
+  --monitor-radius-sm: 0;
 }
 
 .github-monitor {
-  min-height: 100vh;
+  width: min(100%, 65rem);
   background: var(--monitor-bg);
   color: var(--monitor-text);
   padding: 2rem 1rem;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  font-family: inherit;
 }
 
 .monitor-container {
