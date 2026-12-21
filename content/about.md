@@ -95,8 +95,6 @@ a few lines later, in the same note,
 - a friend caught me staring at something for a good five minutes and asked me which girl i was looking at. i pointed to a pigeon. i’d been watching it blink.
 - i spent a summer knocking on doors in canada, trying to sell things to strangers. i didn't realise what that had done to me until a guest speaker came to college and i just walked straight up to him.
 - sometimes when i walk into the mess i try to work out how many people are in there as quickly as possible. i sample a few tables, average out the number of people per table and multiply by the number of tables. idk why i do this.
-- i've trap bar deadlifted 250 kg for two reps. i also coddle kittens, read rilke and listen to taylor swift and lana del rey. i once asked chatgpt if this was an inherent contradiction.
-- i once walked into a third year AI class by mistake. as i was leaving, the professor asked what Q, K and V were in a transformer. i knew the answer so i answered him on my way out.
 - i've highlighted 133 passages in Andrew Roberts' biography of napoleon. among them, the fact that he packed 125 books.
 - i made a [vocabulary trainer](https://github.com/thewildofficial/vocab-trainer) that gives you an elo rating. you can lose elo to a word.
 - for my final project at IIT Ropar i [made it possible to interrogate the collected works of Ray Peat](https://github.com/thewildofficial/PeatLearn).
