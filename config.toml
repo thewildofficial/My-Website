@@ -4,6 +4,8 @@ title = "Aban Hasan"
 theme = "hermit"
 enableEmoji = true
 googleAnalyticsID = "G-G3F606BLYN"
+# Non-page files in content/ that must not be published
+ignoreFiles = ["content/prom_FAQ\\.txt$"]
 # Disable livereload in production
 disableLiveReload = true
 
@@ -38,17 +40,21 @@ disableLiveReload = true
     url = "/about"
     weight = 1
   [[menu.main]]
-    name = "Posts"
-    url = "/posts/"
+    name = "Research"
+    url = "/portfolio"
     weight = 2
   [[menu.main]]
-    name = "Portfolio"
-    url = "/portfolio"
+    name = "Writing"
+    url = "/posts/"
     weight = 3
   [[menu.main]]
     name = "Record"
     url = "/credentials"
     weight = 4
+  [[menu.main]]
+    name = "Resume"
+    url = "/resume"
+    weight = 5
 # SEO TITLE : Byte Geek: Short Reads About Productivity And Technology
 
 [markup]
