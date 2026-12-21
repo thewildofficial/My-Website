@@ -87,6 +87,19 @@ a few lines later, in the same note,
 
 > Reality got an insanely good graphics designer, I've barely seen artifacts in this playthrough
 
+## books
+
+a few books i've heavily highlighted lately (the rest are on [goodreads](https://www.goodreads.com/user/show/127695097-aban)):
+
+- *Napoleon: A Life* — Andrew Roberts. 133 passages highlighted, including the fact that he packed 125 books on campaign.
+- *Fear and Trembling* & *The Sickness Unto Death* — Søren Kierkegaard.
+- *Superintelligence* — Nick Bostrom. (my main note in the margins: “if a machine was truly superintelligent, wouldn’t it know the intentions behind a statement? else we’re just building a hyperautist.”)
+- *A Brief History of Intelligence* — Max Bennett. (one of my two notes in the margins is just “are fishes retarded?”)
+- *Layla and Majnun* — Nizami Ganjavi.
+- *The Myth of the Rational Voter* — Bryan Caplan.
+- *Thinking in Bets* — Annie Duke.
+- *Phaedrus* — Plato.
+
 ## assorted trivia
 
 - i applied to MATS winter 2027 (empirical stream), got to round three, and didn't get in :( really wanted to work with David Africa. [read about my MATS attempt](/mats/).
@@ -95,7 +108,6 @@ a few lines later, in the same note,
 - a friend caught me staring at something for a good five minutes and asked me which girl i was looking at. i pointed to a pigeon. i’d been watching it blink.
 - i spent a summer knocking on doors in canada, trying to sell things to strangers. i didn't realise what that had done to me until a guest speaker came to college and i just walked straight up to him.
 - sometimes when i walk into the mess i try to work out how many people are in there as quickly as possible. i sample a few tables, average out the number of people per table and multiply by the number of tables. idk why i do this.
-- i've highlighted 133 passages in Andrew Roberts' biography of napoleon. among them, the fact that he packed 125 books.
 - i made a [vocabulary trainer](https://github.com/thewildofficial/vocab-trainer) that gives you an elo rating. you can lose elo to a word.
 - for my final project at IIT Ropar i [made it possible to interrogate the collected works of Ray Peat](https://github.com/thewildofficial/PeatLearn).
 - Caleb Friesen came by metacog (now Superfold Intelligence) and i got to meet him :)
