@@ -1093,3 +1093,82 @@ a.footnote-ref {
     right: 1.2em;
   }
 }
+
+// Home
+//
+.home-lede {
+  margin: .9rem 0 2.8rem;
+  font-size: 1.16rem;
+  line-height: 1.7;
+  max-width: 40rem;
+}
+
+.home-section {
+  margin-top: 2.6rem;
+
+  > p:not(.home-label) {
+    max-width: 42rem;
+    margin: 0 0 .9rem;
+  }
+}
+
+.home-label {
+  margin: 0 0 1rem;
+  color: $theme;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.home-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: .9rem 0;
+    border-top: 1px solid rgba(238, 232, 223, .14);
+
+    &:last-child {
+      border-bottom: 1px solid rgba(238, 232, 223, .14);
+    }
+  }
+
+  a {
+    font-weight: 700;
+    box-shadow: inset 0 -2px 0 rgba(179, 75, 75, .55);
+
+    &:hover {
+      box-shadow: inset 0 -1em 0 rgba(179, 75, 75, .85);
+    }
+  }
+
+  span {
+    display: block;
+    margin-top: .25rem;
+    color: $highlight-grey;
+    font-size: .9rem;
+    max-width: 40rem;
+  }
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.3rem;
+  margin: 0;
+  font-size: .92rem;
+
+  a {
+    color: $highlight-grey;
+
+    &:hover {
+      color: $text;
+    }
+  }
+}
+
+.record-grid .record-card {
+  min-height: 12rem;
+}
