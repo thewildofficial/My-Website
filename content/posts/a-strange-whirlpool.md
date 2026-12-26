@@ -32,7 +32,7 @@ Prometheus was created in an underground lab.
 
 a team of scientists were trying to achieve AGI - artificial general intelligence
 
-the lab housing the training of AGI was big, spacious, containing vast arrays of server racks (I didn’t know what GPU datacenters were back then, but my mind could Imagine a datacenter just fine)
+the lab housing the training of AGI was big, spacious, containing vast arrays of server racks (I didn’t know what GPU datacenters were back then, but my mind could imagine a datacenter just fine)
 
 you’d talk to Prometheus… on a terminal, little chat messages, and it’d talk back
 
@@ -62,7 +62,7 @@ Prometheus turns its gaze the greatest liquidity machine in human history: the f
 
 Prometheus, now sitting on its Amazon Turk bankroll, decides to make a pivot, like any sharp, like any young quant with asymmetric information and guile… Prometheus creates a hedge fund, but completely in silence.
 
-Prometheus is not bottlenecked by traditionally human constraints (even especially intelligent ones!): it’s disembodied, doesn’t have registration under any government, no citizenship and more Importantly - never, ever rests, never has an offday - and is always mathematically precise to the n-th decimal place
+Prometheus is not bottlenecked by traditionally human constraints (even especially intelligent ones!): it’s disembodied, doesn’t have registration under any government, no citizenship and more importantly - never, ever rests, never has an offday - and is always mathematically precise to the n-th decimal place
 
 he doesn’t need to join an organization, need to coordinate with others, have information transaction bottlenecks like we do in visual-spatial or in our monochannel linguistic apparatus: it can just… parallelize, repeatedly.
 
@@ -84,17 +84,17 @@ All in all together, nobody can even see the bump - but Prometheus sees, and Pro
 
 and like a super human quant, it sees the market structure everywhere - in home prices, in commodity and energy, tech stocks that rise and fall with human greed and fear
 
-the market reflects a human vulnerability: a psychological one, that is deeply Imprinted in every single one: a vulnerability that Prometheus simply doesn’t have, because it was never in its training loop: the Immunity of an outsider
+the market reflects a human vulnerability: a psychological one, that is deeply imprinted in every single one: a vulnerability that Prometheus simply doesn’t have, because it was never in its training loop: the immunity of an outsider
 
 Prometheus, gets very very rich (in a month), and nobody knows, because it’s not one asset, not one concentration, it’s billions - trillions, decentralized across millions of “dummy” accounts
 
 it looks like the standard market finding its expansions and contractions across all of human activity, but one force is absolutely not human here
 
-my recollection ends in that Prometheus, now the richest entity in the world, realizes that it secretly controls all of humanity, it can sway governments, corporations, blackmail any powerful person it may wish: towards its own end, and it decides to. I don’t recall the fallout, nor do I think Tegmark explicitly wrote on in that book, but this Imagery really, really stuck
+my recollection ends in that Prometheus, now the richest entity in the world, realizes that it secretly controls all of humanity, it can sway governments, corporations, blackmail any powerful person it may wish: towards its own end, and it decides to. I don’t recall the fallout, nor do I think Tegmark explicitly wrote on in that book, but this imagery really, really stuck
 
 what would it mean to be so unimaginably powerful, yet no one even knows that you are, not a single soul (save a select few who created you) - even knows your name
 
-now, in 2026(7), this seems very cliche. if you’re like me, and lurk LessWrong constantly, do alignment research or actively follow it, this isn’t fiction, but back when I was an adolescent with coarser instincts and a fertile(r) mind, this was an awe-inspiring, almost lovecraftian Imagination.
+now, in 2026(7), this seems very cliche. if you’re like me, and lurk LessWrong constantly, do alignment research or actively follow it, this isn’t fiction, but back when I was an adolescent with coarser instincts and a fertile(r) mind, this was an awe-inspiring, almost lovecraftian imagination.
 
 This post is not merely a recollection, it’s intensely personal in a sense, so I suppose at this point, after this winded summary, it’s my duty to tie it all together for you.
 
@@ -166,7 +166,7 @@ and that was what really got the ball rolling, but maybe that’s for another da
 
 I’ve been having dreams like this, for years, ever since I swallowed Prometheus’s pill, and I mean this without an iota of grandiosity or faux brilliance, elevating myself to a visionary of some kind: EVEN THOUGH I got interested in this alien tech very early on.
 
-In effect though, my sense of perception about reality itself, has turned on an axis before then, It’s an Impasse, a gate that you pass and can’t return, a phantasma you glance at, and is etched in the fiber of your being.
+In effect though, my sense of perception about reality itself, has turned on an axis before then, It’s an impasse, a gate that you pass and can’t return, a phantasma you glance at, and is etched in the fiber of your being.
 
 even in my day to day existence, when I walk in the park, out with friends, I become extremely fixated, on tiny details - which I’m not sure is in my intrinsic nature - but is a sense of detachment, an all encompassing foci, a union of contradictions across multitudes, which comprise in essence, a fundamental unit - information.
 
